@@ -1,4 +1,4 @@
-# My Research Agent Skills
+# PigeonChu Research Agent Skills
 
 面向科研与系统工程场景的通用 Agent Skills 仓库，遵循标准 `skills/<name>/SKILL.md` 结构，不绑定特定 Agent Harness，可在各类支持 Agent Skills 的编程助手中复用。
 
@@ -41,7 +41,7 @@
 直接将本仓库地址发给你的 Agent，让它自动安装即可，例如：
 
 ```text
-请帮我从 https://github.com/Jack-WC/My-Research-Agent-Skills 安装其中的全部 Agent Skills（或指定安装 chinese-grant-writing / tech-doc-writing / team-workflow）。
+请帮我从 https://github.com/Jack-WC/PigeonChu-Research-Agent-Skills 安装其中的全部 Agent Skills（或指定安装 chinese-grant-writing / tech-doc-writing / team-workflow）。
 ```
 
 ## 6. 开源协议
