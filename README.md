@@ -2,6 +2,9 @@
 
 面向科研与系统工程场景的通用 Agent Skills 仓库，遵循标准 `skills/<name>/SKILL.md` 结构，不绑定特定 Agent Harness，可在各类支持 Agent Skills 的编程助手中复用。
 
+> [!NOTE]
+> **适用范围声明**：本 skills 仓库是根据个人的实际科研过程中总结出来的，主要是面向 AI/计算机/集成电路等领域科研和代码编程，其他领域不一定有效。`skills` 目录会随着个人实际的使用过程中不断新增与完善，也欢迎大家测试并提出有用的建议和想法。
+
 ## 1. 目的
 
 整理并开源本仓库主要出于三个实际需求：
@@ -33,11 +36,7 @@
 | **`tech-doc-writing`** | 有效果，但有限 | 效果好 | 未测试 |
 | **`team-workflow`** | 效果好（因为 Codex 默认没有 subagent） | 效果好 | 未测试 |
 
-## 5. 适用范围声明
-
-本 skills 仓库是根据个人的实际科研过程中总结出来的，主要是面向 AI/计算机/集成电路等领域科研和代码编程，其他领域不一定有效。`skills` 目录会随着个人实际的使用过程中不断新增与完善，也欢迎大家测试并提出有用的建议和想法。
-
-## 6. 使用方式
+## 5. 使用方式
 
 直接将本仓库地址发给你的 Agent，让它自动安装即可，例如：
 
@@ -45,6 +44,6 @@
 请帮我从 https://github.com/Jack-WC/My-Research-Agent-Skills 安装其中的全部 Agent Skills（或指定安装 chinese-grant-writing / tech-doc-writing / team-workflow）。
 ```
 
-## 7. 开源协议
+## 6. 开源协议
 
 本项目采用 [MIT License](./LICENSE) 开源。
